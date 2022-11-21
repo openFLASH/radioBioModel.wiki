@@ -20,6 +20,9 @@ Before starting the script, several simulation parameters can be defined in the 
 |TotalDose| Vector of double | Define the total dose (Gy) deposited by the beam. If there are several values in the vector, the simulation is repeated for each value sequentially.|
 |O2| Vector of double | Define the initial oxygen concentration (umol/l). If there are several values in the vector, the simulation is repeated for each value sequentially.|
 |param.pH |double| pH at which the simulation is run|
+|TimeSimuMax|double|Duration (s) of the simulation. The last species concentration is computed at time = TimeSimuMax|
+|TimeStep|double| Time interval (s) between simulation points|
+
 
 After starting the script, the computation will be run for every combination of dose, dose rate and initial oxygen concentration.
 
@@ -44,6 +47,8 @@ Before starting the script, several simulation parameters can be defined in the 
 |param.pH |double| pH at which the simulation is run|
 |Period| Vector of double| Period (s) between two successive pulses. If there are several values in the vector, the simulation is repeated for each value sequentially.|
 |DutyCycle|Vector of double| Duty cycle (fraction) between the beam ON and the total period of one pulse. DutyCycle = 0.2 means that during one period, the beam is ON for 20% of the time and OFF for 80% of the time.  If there are several values in the vector, the simulation is repeated for each value sequentially.|
+|TimeSimuMax|double|Duration (s) of the simulation. The last species concentration is computed at time = TimeSimuMax|
+|TimeStep|double| Time interval (s) between simulation points|
 
 After starting the script, the computation will be run for every combination of period and duty cycle.
 
