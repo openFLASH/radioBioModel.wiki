@@ -5,6 +5,7 @@ This repository contains the Matlab implementation of the radiochemical model de
 # User manual
 
 The '/scripts' directory  contains the scripts to use to start a simulation.
+
 The '/function' directory  contains the functions carrying out the computation.
 
 ## Simulation with continuous beam
