@@ -10,7 +10,7 @@ The '/function' directory  contains the functions carrying out the computation.
 
 ## Simulation with continuous beam
 
-To start a simulation with a continuous beam, use the script 'scripts\radiochemical\oxygenKinetics.m'
+To start a simulation with a continuous beam, use the script `scripts\radiochemical\oxygenKinetics.m`
 
 Before starting the script, several simulation parameters can be defined in the script
 
@@ -32,15 +32,15 @@ In addition, the results are saved on disk in Matlab .mat files. The following v
 
 ## Simulation with pulsed beam
 
-To start a simulation with a pulsed beam, use the script 'scripts\radiochemical\oxygenKinetics_Period.m'
+To start a simulation with a pulsed beam, use the script `scripts\radiochemical\oxygenKinetics_Period.m`
 
 Before starting the script, several simulation parameters can be defined in the script
 
 | **Variable name** | **Variable type**  |**Description** |
 | :----------- | :----------- | :----------- |
-|doseRate| double | Define the average dose rate (Gy/s) of the beam. If there are several values in the vector, the simulation is repeated for each value sequentially.|
-|TotalDose| double | Define the total dose (Gy) deposited by the beam. If there are several values in the vector, the simulation is repeated for each value sequentially.|
-|O2| Vector of double | Define the initial oxygen concentration (umol/l). If there are several values in the vector, the simulation is repeated for each value sequentially.|
+|doseRate| double | Define the average dose rate (Gy/s) of the beam. |
+|TotalDose| double | Define the total dose (Gy) deposited by the beam. |
+|O2| double | Define the initial oxygen concentration (umol/l). |
 |param.pH |double| pH at which the simulation is run|
 |Period| Vector of double| Period (s) between two successive pulses. If there are several values in the vector, the simulation is repeated for each value sequentially.|
 |DutyCycle|Vector of double| Duty cycle (fraction) between the beam ON and the total period of one pulse. DutyCycle = 0.2 means that during one period, the beam is ON for 20% of the time and OFF for 80% of the time.  If there are several values in the vector, the simulation is repeated for each value sequentially.|
@@ -51,7 +51,7 @@ After starting the script, the computation will be run for every combination of 
 ## Modifying the rate constants
 
 The rate constants of the radio-chemical equations are defined in the files `paramKinectisDiffusion.m` and `paramRadiolytic.m`.
-If one wants to change the value of the rate constant, it is of course possible to modify these 2 files.
+If one wants to change the value of the rate constant, it is of course possible to modify these two files.
 
 There is another method to change the value of the rate constant during the execution of the script by calling the function `set_k_in_param.m`.
 There is an example of the use of `set_k_in_param.m` in the script `scripts\radiochemical\oxygenKinetics_kSensitivity.m` that can be used to study the sensitivity of the model to the value of the rate constants.
