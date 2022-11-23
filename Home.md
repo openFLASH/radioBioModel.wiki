@@ -1,4 +1,4 @@
-This repository contains the Matlab implementation of the radiochemical model described in the article ""
+This repository contains the [Matlab](https://nl.mathworks.com/products/matlab.html) implementation of the radiochemical model described in the article ""
 [A physicochemical model of reaction kinetics supports peroxyl radical recombination as the main determinant of the FLASH effect](https://doi.org/10.1016/j.radonc.2020.06.001) ".
 
 
